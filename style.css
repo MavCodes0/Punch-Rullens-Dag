@@ -1,0 +1,231 @@
+/* ======= BODY ======= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ======= H1 ======= */
+#h11 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    opacity: 0;
+    animation: fadeIn 1.2s ease-in-out forwards;
+    animation-delay: 0.1s;
+}
+
+/* ======= FLEX CONTAINER ======= */
+#content-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1100px;
+    margin: 40px auto;
+    gap: 30px;
+    padding: 0 20px;
+    flex-wrap: nowrap;
+}
+
+/* ======= TEXTBLOCK ======= */
+#div1 {
+    flex: 1 1 auto;
+    max-width: calc(100% - 320px);
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    opacity: 1;
+}
+
+/* ======= UNDERRUBRIK I TEXTBLOCK ======= */
+#div1 h2 {
+    font-size: 1.6rem;
+    color: #16a085;
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: zoomIn 1s ease forwards;
+}
+
+/* ======= LISTA FUN FACTS ======= */
+#ul1, #ul1 ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#ul1 > li {
+    margin-bottom: 20px;
+    background-color: #ecf0f1;
+    border-left: 5px solid #16a085;
+    padding: 15px 20px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+#ul1 > li:hover {
+    background-color: #e0f7f4;
+    box-shadow: 0 8px 20px rgba(22, 160, 133, 0.4);
+    transform: translateY(-5px);
+}
+
+#ul1 ul li {
+    margin-left: 20px;
+    list-style: disc;
+    color: #444;
+    font-size: 0.95rem;
+}
+
+/* Animation delay för varje listpunkt */
+#ul1 > li:nth-child(1) { animation-delay: 0.2s; }
+#ul1 > li:nth-child(2) { animation-delay: 0.4s; }
+#ul1 > li:nth-child(3) { animation-delay: 0.6s; }
+#ul1 > li:nth-child(4) { animation-delay: 0.8s; }
+#ul1 > li:nth-child(5) { animation-delay: 1s; }
+#ul1 > li:nth-child(6) { animation-delay: 1.2s; }
+
+/* ======= BILD + KNAPP CONTAINER ======= */
+#img-container {
+    flex: 0 0 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    opacity: 1;
+}
+
+/* ======= BILD ======= */
+#img1 {
+    width: 280px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#img1:hover {
+    animation: swing 0.6s ease forwards;
+    transform-origin: center bottom;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* ======= KNAPP ======= */
+#btn1 {
+    background-color: #16a085;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#btn1:hover {
+    animation: pulse 1s infinite;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* ======= PARAGRAF FUN FACTS ======= */
+#p2 {
+    background-color: #ecf0f1;
+    border: 2px solid #16a085;
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin: 0;
+    font-size: 1rem;
+    color: #444;
+    max-width: 280px;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 4px 6px rgba(22, 160, 133, 0.2);
+    transition: box-shadow 0.3s ease;
+}
+
+#p2:hover {
+    box-shadow: 0 8px 12px rgba(22, 160, 133, 0.4);
+}
+
+/* ======= LÄNK SOM KNAPP ======= */
+#img-container a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #16a085;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 16px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+#img-container a:hover {
+    animation: pulse 1s infinite;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+
+/* ======= ANIMATIONER ======= */
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 14px 30px rgba(0,0,0,0.35);
+    }
+    100% {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+}
+
+@keyframes swing {
+    0% { transform: rotate(0deg) scale(1.05); }
+    25% { transform: rotate(5deg) scale(1.05); }
+    50% { transform: rotate(-5deg) scale(1.05); }
+    75% { transform: rotate(3deg) scale(1.05); }
+    100% { transform: rotate(0deg) scale(1.05); }
+}

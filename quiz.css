@@ -1,0 +1,143 @@
+/* ======= BODY ======= */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ======= H1 ======= */
+#h11 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+    opacity: 0;
+    animation: fadeIn 1.2s ease-in-out forwards;
+    animation-delay: 0.1s;
+}
+
+/* ======= FLEX CONTAINER ======= */
+#content-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 700px;
+    margin: 40px auto;
+    gap: 30px;
+    padding: 0 20px;
+    flex-wrap: nowrap;
+}
+
+/* ======= TEXTBLOCK för div1 och div2 ======= */
+#div1, #div2 {
+    flex: 1 1 auto;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+#div1 {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#div2 {
+    opacity: 0;
+    transform: translateY(20px);
+    display: none;
+}
+
+#div2.visible {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#div1 h2 {
+    font-size: 1.6rem;
+    color: #16a085;
+    margin-bottom: 30px;
+    opacity: 0;
+    animation: zoomIn 1s ease forwards;
+}
+
+#div2 h2 {
+    font-size: 1.6rem;
+    color: #2980b9;
+    margin-bottom: 30px;
+    opacity: 0;
+    animation: zoomIn 1s ease forwards;
+}
+
+/* ======= KNAPPSTYLING ======= */
+button {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    background-color: #16a085;
+    color: white;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 16px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    animation: pulse 1s infinite;
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+#div2 button {
+    background-color: #2980b9;
+}
+
+#div2 button:hover {
+    animation: pulse 1s infinite;
+    transform: scale(1.07);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.3);
+}
+
+/* ======= ANIMATIONER ======= */
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 14px 30px rgba(0,0,0,0.35);
+    }
+    100% {
+        transform: scale(1.05);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+}
